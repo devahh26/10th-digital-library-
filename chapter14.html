@@ -7,100 +7,120 @@
 <title>Chapter 14 - Statistics</title>
 <style>
 *{box-sizing:border-box}
-body{font-family:Arial;background:#f3f6fc;color:#222;margin:0;line-height:1.6}
-header{background:#1746a2;color:white;text-align:center;padding:20px}
+body{font-family:Arial,sans-serif;background:#f3f6fc;color:#222;margin:0;line-height:1.6}
+header{background:#1746a2;color:white;padding:22px 12px;text-align:center}
 main{max-width:900px;margin:auto;padding:14px}
-h2,h3{color:#1746a2}
-.card{background:white;padding:15px;margin:16px 0;border-radius:12px;box-shadow:0 2px 8px #ddd}
-table{border-collapse:collapse;width:100%;margin:12px 0}
+h2{color:#1746a2;border-bottom:2px solid #1746a2;padding-bottom:6px}
+h3{color:#1746a2}
+.card{background:white;border-radius:12px;padding:15px;margin:16px 0;box-shadow:0 2px 8px #00000012}
+table{border-collapse:collapse;width:100%;margin:12px 0;background:white}
 th,td{border:1px solid #aaa;padding:7px;text-align:center}
 th{background:#e7efff}
-details{background:#edf4ff;padding:12px;border-radius:8px;margin-top:12px}
+details{background:#edf4ff;border-radius:8px;padding:12px;margin-top:12px}
 summary{font-weight:bold;color:#1746a2;cursor:pointer}
-.formula{background:#fff7df;padding:10px;margin:10px 0;border-left:4px solid orange}
-.graph{background:white;border:1px solid #ccc;padding:10px;overflow-x:auto}
-.graph svg{width:100%;min-width:300px}
-.back{display:inline-block;background:#1746a2;color:white;padding:10px 15px;text-decoration:none;border-radius:8px}
+.answer{padding:10px 2px}
+.formula{background:#fff7df;border-left:4px solid #e6a700;padding:12px;margin:12px 0}
+.graph{background:white;border:1px solid #ccd5e5;border-radius:10px;padding:8px;margin:12px 0;overflow-x:auto}
+.graph svg{width:100%;min-width:320px;height:auto}
+button{background:#1746a2;color:white;border:0;padding:10px 16px;border-radius:7px;margin:8px 0}
+.back{display:inline-block;background:#1746a2;color:white;text-decoration:none;padding:10px 16px;border-radius:8px}
+.note{color:#555;font-size:14px}
 </style>
 </head>
 <body>
+
 <header>
 <h1>Chapter 14 – Statistics</h1>
 <p>Class 10 Mathematics | Telangana State Board</p>
 </header>
+
 <main>
 <a class="back" href="maths.html">← Back to Maths</a>
 
 <div class="card">
 <h2>Important Formulas</h2>
-<div class="formula">Mean = Σfixi / Σfi</div>
-<div class="formula">Mean = a + (Σfidi / Σfi)</div>
-<div class="formula">Mean = a + h(Σfiui / Σfi)</div>
-<div class="formula">Mode = l + [(f1−f0)/(2f1−f0−f2)] × h</div>
-<div class="formula">Median = l + [(n/2−cf)/f] × h</div>
-<p>fi = frequency, xi = class mark, l = lower boundary, h = class width, cf = cumulative frequency before median class.</p>
+<div class="formula">
+<b>1. Mean – Direct Method</b><br>
+Mean = Σfixi / Σfi
+</div>
+<div class="formula">
+<b>2. Assumed Mean Method</b><br>
+Mean = a + (Σfidi / Σfi)
+</div>
+<div class="formula">
+<b>3. Step Deviation Method</b><br>
+Mean = a + h(Σfiui / Σfi)
+</div>
+<div class="formula">
+<b>4. Mode</b><br>
+Mode = l + [(f1 − f0) / (2f1 − f0 − f2)] × h
+</div>
+<div class="formula">
+<b>5. Median</b><br>
+Median = l + [(n/2 − cf) / f] × h
+</div>
+<p class="note">Here fi = frequency, xi = class mark, l = lower boundary, h = class width, cf = cumulative frequency before median class.</p>
 </div>
 
 <h2>Exercise 14.1 – Mean</h2>
 
 <div class="card">
 <h3>Question 1</h3>
-<p>Find the mean number of plants per house.</p>
+<p>A survey was conducted regarding the number of plants in 20 houses.</p>
 <table>
-<tr><th>Plants</th><th>0–2</th><th>2–4</th><th>4–6</th><th>6–8</th><th>8–10</th><th>10–12</th><th>12–14</th></tr>
+<tr><th>Number of plants</th><th>0–2</th><th>2–4</th><th>4–6</th><th>6–8</th><th>8–10</th><th>10–12</th><th>12–14</th></tr>
 <tr><th>Houses</th><td>1</td><td>2</td><td>1</td><td>5</td><td>6</td><td>2</td><td>3</td></tr>
 </table>
-<details><summary>Show Answer / Solution</summary>
-<p>Class marks xi = 1,3,5,7,9,11,13.</p>
-<table>
-<tr><th>fi</th><th>xi</th><th>fixi</th></tr>
-<tr><td>1</td><td>1</td><td>1</td></tr>
-<tr><td>2</td><td>3</td><td>6</td></tr>
-<tr><td>1</td><td>5</td><td>5</td></tr>
-<tr><td>5</td><td>7</td><td>35</td></tr>
-<tr><td>6</td><td>9</td><td>54</td></tr>
-<tr><td>2</td><td>11</td><td>22</td></tr>
-<tr><td>3</td><td>13</td><td>39</td></tr>
-<tr><th>20</th><th></th><th>162</th></tr>
-</table>
-<p>Mean = Σfixi / Σfi = 162/20.</p>
-<p><b>Answer = 8.1 plants.</b></p>
-</details>
+<p>Find the mean number of plants per house.</p>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p><b>Step 1: Find class marks (xi).</b></p>
+<p>Class mark = (Lower limit + Upper limit) / 2.</p>
+<p>xi = 1, 3, 5, 7, 9, 11, 13.</p>
+<p><b>Step 2: Multiply frequency by class mark.</b></p>
+<table><tr><th>fi</th><th>xi</th><th>fixi</th></tr>
+<tr><td>1</td><td>1</td><td>1</td></tr><tr><td>2</td><td>3</td><td>6</td></tr><tr><td>1</td><td>5</td><td>5</td></tr><tr><td>5</td><td>7</td><td>35</td></tr><tr><td>6</td><td>9</td><td>54</td></tr><tr><td>2</td><td>11</td><td>22</td></tr><tr><td>3</td><td>13</td><td>39</td></tr>
+<tr><th>20</th><th></th><th>162</th></tr></table>
+<p><b>Step 3:</b> Mean = Σfixi / Σfi = 162 / 20.</p>
+<p><b>Answer: 8.1 plants.</b></p>
+</div></details>
 </div>
 
 <div class="card">
 <h3>Question 2</h3>
 <p>Find the mean daily wages of 50 workers.</p>
 <table>
-<tr><th>Wages (₹)</th><th>200–250</th><th>250–300</th><th>300–350</th><th>350–400</th><th>400–450</th></tr>
+<tr><th>Daily wages (₹)</th><th>200–250</th><th>250–300</th><th>300–350</th><th>350–400</th><th>400–450</th></tr>
 <tr><th>Workers</th><td>12</td><td>14</td><td>8</td><td>6</td><td>10</td></tr>
 </table>
-<details><summary>Show Answer / Solution</summary>
-<p>Class marks = 225,275,325,375,425.</p>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks xi = 225, 275, 325, 375, 425.</p>
 <p>Σfi = 50.</p>
-<p>Σfixi = 12(225)+14(275)+8(325)+6(375)+10(425)</p>
-<p>= 15650.</p>
-<p>Mean = 15650/50.</p>
-<p><b>Answer = ₹313.</b></p>
-</details>
+<p>Σfixi = 12(225) + 14(275) + 8(325) + 6(375) + 10(425) = 15650.</p>
+<p>Mean = 15650 / 50.</p>
+<p><b>Answer: ₹313.</b></p>
+</div></details>
 </div>
 
 <div class="card">
 <h3>Question 3</h3>
 <p>The mean pocket allowance is ₹18. Find the missing frequency f.</p>
 <table>
-<tr><th>Allowance</th><th>11–13</th><th>13–15</th><th>15–17</th><th>17–19</th><th>19–21</th><th>21–23</th><th>23–25</th></tr>
+<tr><th>Allowance (₹)</th><th>11–13</th><th>13–15</th><th>15–17</th><th>17–19</th><th>19–21</th><th>21–23</th><th>23–25</th></tr>
 <tr><th>Children</th><td>7</td><td>6</td><td>9</td><td>13</td><td>f</td><td>5</td><td>4</td></tr>
 </table>
-<details><summary>Show Answer / Solution</summary>
-<p>Class marks = 12,14,16,18,20,22,24.</p>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 12, 14, 16, 18, 20, 22, 24.</p>
 <p>Σfi = 44 + f.</p>
 <p>Σfixi = 752 + 20f.</p>
-<p>18 = (752 + 20f)/(44 + f).</p>
+<p>Mean = Σfixi / Σfi.</p>
+<p>18 = (752 + 20f) / (44 + f).</p>
 <p>792 + 18f = 752 + 20f.</p>
 <p>40 = 2f.</p>
 <p><b>Answer: f = 20.</b></p>
-</details>
+</div></details>
 </div>
 
 <div class="card">
@@ -110,12 +130,14 @@ summary{font-weight:bold;color:#1746a2;cursor:pointer}
 <tr><th>Heart beats</th><th>65–68</th><th>68–71</th><th>71–74</th><th>74–77</th><th>77–80</th><th>80–83</th><th>83–86</th></tr>
 <tr><th>Women</th><td>2</td><td>4</td><td>3</td><td>8</td><td>7</td><td>4</td><td>2</td></tr>
 </table>
-<details><summary>Show Answer / Solution</summary>
-<p>Class marks = 66.5,69.5,72.5,75.5,78.5,81.5,84.5.</p>
-<p>Σfi = 30 and Σfixi = 2277.</p>
-<p>Mean = 2277/30.</p>
-<p><b>Answer = 75.9 beats per minute.</b></p>
-</details>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 66.5, 69.5, 72.5, 75.5, 78.5, 81.5, 84.5.</p>
+<p>Σfi = 30.</p>
+<p>Σfixi = 2277.</p>
+<p>Mean = 2277 / 30.</p>
+<p><b>Answer: 75.9 beats per minute.</b></p>
+</div></details>
 </div>
 
 <div class="card">
@@ -125,15 +147,489 @@ summary{font-weight:bold;color:#1746a2;cursor:pointer}
 <tr><th>Oranges</th><th>10–14</th><th>15–19</th><th>20–24</th><th>25–29</th><th>30–34</th></tr>
 <tr><th>Baskets</th><td>15</td><td>110</td><td>135</td><td>115</td><td>25</td></tr>
 </table>
-<details><summary>Show Answer / Solution</summary>
-<p>Class marks = 12,17,22,27,32.</p>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 12, 17, 22, 27, 32.</p>
 <p>Σfi = 400.</p>
 <p>Σfixi = 8925.</p>
-<p>Mean = 8925/400.</p>
-<p><b>Answer ≈ 22.31 oranges.</b></p>
-</details>
+<p>Mean = 8925 / 400.</p>
+<p><b>Answer: 22.31 oranges (approximately).</b></p>
+</div></details>
 </div>
-</main>
-</body>
-</html>
 
+<div class="card">
+<h3>Question 6</h3>
+<p>Find the mean daily expenditure on food of 25 households.</p>
+<table>
+<tr><th>Expenditure (₹)</th><th>100–150</th><th>150–200</th><th>200–250</th><th>250–300</th><th>300–350</th></tr>
+<tr><th>Households</th><td>4</td><td>5</td><td>12</td><td>2</td><td>2</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 125, 175, 225, 275, 325.</p>
+<p>Σfi = 25.</p>
+<p>Σfixi = 5275.</p>
+<p>Mean = 5275 / 25.</p>
+<p><b>Answer: ₹211.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 7</h3>
+<p>Find the mean concentration of SO2 in the air.</p>
+<table>
+<tr><th>SO2 concentration (ppm)</th><th>0–0.04</th><th>0.04–0.08</th><th>0.08–0.12</th><th>0.12–0.16</th><th>0.16–0.20</th><th>0.20–0.24</th></tr>
+<tr><th>Frequency</th><td>4</td><td>9</td><td>9</td><td>2</td><td>4</td><td>2</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 0.02, 0.06, 0.10, 0.14, 0.18, 0.22.</p>
+<p>Σfi = 30.</p>
+<p>Σfixi = 2.96.</p>
+<p>Mean = 2.96 / 30.</p>
+<p><b>Answer: 0.099 ppm (approximately).</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 8</h3>
+<p>Find the mean number of days a student was present out of 56 days.</p>
+<table>
+<tr><th>Days</th><th>35–38</th><th>38–41</th><th>41–44</th><th>44–47</th><th>47–50</th><th>50–53</th><th>53–56</th></tr>
+<tr><th>Students</th><td>1</td><td>3</td><td>4</td><td>4</td><td>7</td><td>10</td><td>11</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 36.5, 39.5, 42.5, 45.5, 48.5, 51.5, 54.5.</p>
+<p>Σfi = 40.</p>
+<p>Mean = Σfixi / 40.</p>
+<p><b>Answer: 49 days (approximately).</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 9</h3>
+<p>Find the mean literacy rate of 35 cities.</p>
+<table>
+<tr><th>Literacy rate (%)</th><th>45–55</th><th>55–65</th><th>65–75</th><th>75–85</th><th>85–95</th></tr>
+<tr><th>Cities</th><td>3</td><td>10</td><td>11</td><td>8</td><td>3</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Class marks: 50, 60, 70, 80, 90.</p>
+<p>Σfi = 35.</p>
+<p>Σfixi = 2430.</p>
+<p>Mean = 2430 / 35.</p>
+<p><b>Answer: 69.43% (approximately).</b></p>
+</div></details>
+</div>
+
+<h2>Exercise 14.2 – Mode</h2>
+
+<div class="card">
+<h3>Question 1</h3>
+<p>Find the mode and mean of the ages of patients admitted in a hospital.</p>
+<table>
+<tr><th>Age</th><th>5–15</th><th>15–25</th><th>25–35</th><th>35–45</th><th>45–55</th><th>55–65</th></tr>
+<tr><th>Patients</th><td>6</td><td>11</td><td>21</td><td>23</td><td>14</td><td>5</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p><b>Mode:</b> Modal class = 35–45.</p>
+<p>l = 35, h = 10, f1 = 23, f0 = 21, f2 = 14.</p>
+<p>Mode = 35 + [(23−21)/(46−21−14)] × 10.</p>
+<p>Mode = 35 + (2/11) × 10 ≈ 36.8 years.</p>
+<p><b>Mean:</b> Class marks = 10, 20, 30, 40, 50, 60.</p>
+<p>Σfi = 80; Σfixi = 2830.</p>
+<p>Mean = 2830 / 80 = 35.375.</p>
+<p><b>Answer: Mode ≈ 36.8 years; Mean ≈ 35.37 years.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 2</h3>
+<p>Find the modal lifetime of 225 electrical components.</p>
+<table>
+<tr><th>Lifetime (hours)</th><th>0–20</th><th>20–40</th><th>40–60</th><th>60–80</th><th>80–100</th><th>100–120</th></tr>
+<tr><th>Frequency</th><td>10</td><td>35</td><td>52</td><td>61</td><td>38</td><td>29</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Modal class = 60–80.</p>
+<p>l = 60, h = 20, f1 = 61, f0 = 52, f2 = 38.</p>
+<p>Mode = 60 + [(61−52)/(122−52−38)] × 20.</p>
+<p>= 60 + (9/32) × 20.</p>
+<p><b>Answer: 65.625 hours.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 3</h3>
+<p>Find the modal monthly expenditure and mean monthly expenditure of 200 families.</p>
+<table>
+<tr><th>Expenditure (₹)</th><th>1000–1500</th><th>1500–2000</th><th>2000–2500</th><th>2500–3000</th><th>3000–3500</th><th>3500–4000</th><th>4000–4500</th><th>4500–5000</th></tr>
+<tr><th>Families</th><td>24</td><td>40</td><td>33</td><td>28</td><td>30</td><td>22</td><td>16</td><td>7</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Modal class = 1500–2000.</p>
+<p>l = 1500, h = 500, f1 = 40, f0 = 24, f2 = 33.</p>
+<p>Mode = 1500 + [(40−24)/(80−24−33)] × 500.</p>
+<p>Mode ≈ ₹1847.83.</p>
+<p>For mean, use class marks and calculate Σfixi / Σfi.</p>
+<p>Σfi = 200; Σfixi = 532500.</p>
+<p><b>Mean = ₹2662.50.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 4</h3>
+<p>Find the mode and mean of the teacher-student ratio.</p>
+<table>
+<tr><th>Ratio</th><th>15–20</th><th>20–25</th><th>25–30</th><th>30–35</th><th>35–40</th><th>40–45</th><th>45–50</th><th>50–55</th></tr>
+<tr><th>States</th><td>3</td><td>8</td><td>9</td><td>10</td><td>3</td><td>0</td><td>0</td><td>2</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Modal class = 30–35.</p>
+<p>l = 30, h = 5, f1 = 10, f0 = 9, f2 = 3.</p>
+<p>Mode = 30 + [(10−9)/(20−9−3)] × 5.</p>
+<p>Mode ≈ 30.6.</p>
+<p>Mean = Σfixi / Σfi.</p>
+<p><b>Mean = 29.2; Mode ≈ 30.6.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 5</h3>
+<p>Find the mode of runs scored by top batsmen.</p>
+<table>
+<tr><th>Runs</th><th>3000–4000</th><th>4000–5000</th><th>5000–6000</th><th>6000–7000</th><th>7000–8000</th><th>8000–9000</th><th>9000–10000</th><th>10000–11000</th></tr>
+<tr><th>Batsmen</th><td>4</td><td>18</td><td>9</td><td>7</td><td>6</td><td>3</td><td>1</td><td>1</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Modal class = 4000–5000.</p>
+<p>l = 4000, h = 1000, f1 = 18, f0 = 4, f2 = 9.</p>
+<p>Mode = l + [(f1−f0)/(2f1−f0−f2)] × h.</p>
+<p><b>Answer: Approximately 4608.7 runs.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 6</h3>
+<p>Find the mode of the number of cars passing through a spot.</p>
+<table>
+<tr><th>Cars</th><th>0–10</th><th>10–20</th><th>20–30</th><th>30–40</th><th>40–50</th><th>50–60</th><th>60–70</th><th>70–80</th></tr>
+<tr><th>Frequency</th><td>7</td><td>14</td><td>13</td><td>12</td><td>20</td><td>11</td><td>15</td><td>8</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Modal class = 40–50.</p>
+<p>l = 40, h = 10, f1 = 20, f0 = 12, f2 = 11.</p>
+<p>Mode = 40 + [(20−12)/(40−12−11)] × 10.</p>
+<p><b>Answer: Approximately 44.7 cars.</b></p>
+</div></details>
+</div>
+
+<h2>Exercise 14.3 – Median</h2>
+
+<div class="card">
+<h3>Question 1</h3>
+<p>Find the median, mean and mode of monthly electricity consumption of 68 consumers.</p>
+<table>
+<tr><th>Consumption</th><th>65–85</th><th>85–105</th><th>105–125</th><th>125–145</th><th>145–165</th><th>165–185</th><th>185–205</th></tr>
+<tr><th>Consumers</th><td>4</td><td>5</td><td>13</td><td>20</td><td>14</td><td>8</td><td>4</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Total frequency n = 68; n/2 = 34.</p>
+<p>Cumulative frequencies: 4, 9, 22, 42, 56, 64, 68.</p>
+<p>Median class = 125–145.</p>
+<p>l = 125, cf = 22, f = 20, h = 20.</p>
+<p>Median = 125 + [(34−22)/20] × 20 = 137.</p>
+<p>Mean = Σfixi / Σfi = 9319 / 68 ≈ 137.05.</p>
+<p>Mode = 125 + [(20−13)/(40−13−14)] × 20 ≈ 135.76.</p>
+<p><b>Answer: Median = 137; Mean ≈ 137.05; Mode ≈ 135.76.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 2</h3>
+<p>If the median of 60 observations is 28.5, find x and y.</p>
+<table>
+<tr><th>Class interval</th><th>0–10</th><th>10–20</th><th>20–30</th><th>30–40</th><th>40–50</th><th>50–60</th></tr>
+<tr><th>Frequency</th><td>5</td><td>x</td><td>20</td><td>15</td><td>y</td><td>5</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Total frequency: 5 + x + 20 + 15 + y + 5 = 60.</p>
+<p>Therefore x + y = 15. (1)</p>
+<p>Median class = 20–30; l = 20, h = 10, f = 20, cf = 5 + x, n/2 = 30.</p>
+<p>28.5 = 20 + [(30 − (5+x))/20] × 10.</p>
+<p>8.5 = (25−x)/2.</p>
+<p>17 = 25−x, so x = 8.</p>
+<p>From (1), y = 15−8 = 7.</p>
+<p><b>Answer: x = 8, y = 7.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 3</h3>
+<p>Find the median age of 100 policy holders.</p>
+<table>
+<tr><th>Age below (years)</th><th>20</th><th>25</th><th>30</th><th>35</th><th>40</th><th>45</th><th>50</th><th>55</th><th>60</th></tr>
+<tr><th>Policy holders</th><td>2</td><td>6</td><td>24</td><td>45</td><td>78</td><td>89</td><td>92</td><td>98</td><td>100</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Convert less-than cumulative frequency into class frequencies by subtraction.</p>
+<p>Frequencies: 2, 4, 18, 21, 33, 11, 3, 6, 2.</p>
+<p>n = 100, n/2 = 50.</p>
+<p>Median class = 35–40; l = 35, cf = 45, f = 33, h = 5.</p>
+<p>Median = 35 + [(50−45)/33] × 5.</p>
+<p><b>Answer: Median age ≈ 35.76 years.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 4</h3>
+<p>Find the median length of 40 leaves. Convert the classes into continuous intervals as indicated.</p>
+<table>
+<tr><th>Length (mm)</th><th>118–126</th><th>127–135</th><th>136–144</th><th>145–153</th><th>154–162</th><th>163–171</th><th>172–180</th></tr>
+<tr><th>Leaves</th><td>3</td><td>5</td><td>9</td><td>12</td><td>5</td><td>4</td><td>2</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>Continuous classes: 117.5–126.5, 126.5–135.5, 135.5–144.5, 144.5–153.5, ...</p>
+<p>n = 40, n/2 = 20.</p>
+<p>Median class = 144.5–153.5.</p>
+<p>l = 144.5, cf = 17, f = 12, h = 9.</p>
+<p>Median = 144.5 + [(20−17)/12] × 9.</p>
+<p><b>Answer: 146.75 mm.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 5</h3>
+<p>Find the median lifetime of 400 neon lamps.</p>
+<table>
+<tr><th>Lifetime (hours)</th><th>1500–2000</th><th>2000–2500</th><th>2500–3000</th><th>3000–3500</th><th>3500–4000</th><th>4000–4500</th><th>4500–5000</th></tr>
+<tr><th>Lamps</th><td>14</td><td>56</td><td>60</td><td>86</td><td>74</td><td>62</td><td>48</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>n = 400; n/2 = 200.</p>
+<p>Cumulative frequencies: 14, 70, 130, 216, 290, 352, 400.</p>
+<p>Median class = 3000–3500.</p>
+<p>l = 3000, cf = 130, f = 86, h = 500.</p>
+<p>Median = 3000 + [(200−130)/86] × 500.</p>
+<p><b>Answer: Approximately 3406.98 hours.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 6</h3>
+<p>Find the median, mean and mode of the number of letters in 100 surnames.</p>
+<table>
+<tr><th>Number of letters</th><th>1–4</th><th>4–7</th><th>7–10</th><th>10–13</th><th>13–16</th><th>16–19</th></tr>
+<tr><th>Surnames</th><td>6</td><td>30</td><td>40</td><td>16</td><td>4</td><td>4</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>n = 100, n/2 = 50.</p>
+<p>Cumulative frequencies: 6, 36, 76, 92, 96, 100.</p>
+<p>Median class = 7–10; l = 7, cf = 36, f = 40, h = 3.</p>
+<p>Median = 7 + [(50−36)/40] × 3 = 8.05 (approximately).</p>
+<p>Mean = Σfixi / 100 ≈ 8.32.</p>
+<p>Mode = 7 + [(40−30)/(80−30−16)] × 3 ≈ 7.88.</p>
+<p><b>Answer: Median ≈ 8.05; Mean ≈ 8.32; Mode ≈ 7.88.</b></p>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 7</h3>
+<p>Find the median weight of 30 students.</p>
+<table>
+<tr><th>Weight (kg)</th><th>40–45</th><th>45–50</th><th>50–55</th><th>55–60</th><th>60–65</th><th>65–70</th><th>70–75</th></tr>
+<tr><th>Students</th><td>2</td><td>3</td><td>8</td><td>6</td><td>6</td><td>3</td><td>2</td></tr>
+</table>
+<details><summary>Show Answer / Step-by-Step Solution</summary>
+<div class="answer">
+<p>n = 30; n/2 = 15.</p>
+<p>Cumulative frequencies: 2, 5, 13, 19, 25, 28, 30.</p>
+<p>Median class = 55–60.</p>
+<p>l = 55, cf = 13, f = 6, h = 5.</p>
+<p>Median = 55 + [(15−13)/6] × 5.</p>
+<p><b>Answer: 56.67 kg.</b></p>
+</div></details>
+</div>
+
+<h2>Exercise 14.4 – Graphical Representation of Cumulative Frequency</h2>
+<p>Ogive means cumulative frequency curve. X-axis shows class boundaries and Y-axis shows cumulative frequency.</p>
+
+<div class="card">
+<h3>Question 1 – Less Than Ogive</h3>
+<p>Convert the daily income distribution of 50 workers into a less-than cumulative frequency table and draw its ogive.</p>
+<table>
+<tr><th>Daily income (₹)</th><th>250–300</th><th>300–350</th><th>350–400</th><th>400–450</th><th>450–500</th></tr>
+<tr><th>Workers</th><td>12</td><td>14</td><td>8</td><td>6</td><td>10</td></tr>
+</table>
+<details><summary>Show Answer / Solution / Graph</summary>
+<div class="answer">
+<p><b>Step 1: Cumulative frequency.</b></p>
+<table><tr><th>Income less than</th><th>C.F.</th></tr>
+<tr><td>300</td><td>12</td></tr><tr><td>350</td><td>26</td></tr><tr><td>400</td><td>34</td></tr><tr><td>450</td><td>40</td></tr><tr><td>500</td><td>50</td></tr>
+</table>
+<p><b>Step 2: Plot these points:</b> (250,0), (300,12), (350,26), (400,34), (450,40), (500,50).</p>
+<p><b>Step 3:</b> Join the points with a smooth curve.</p>
+<div class="graph"><div id="graph1"></div></div>
+</div></details>
+</div>
+
+<div class="card">
+<h3>Question 2 – Less Than Ogive</h3>
+<p>Draw a less-than ogive for the weights of 35 students. Obtain the median from the graph and verify using the formula.</p>
+<table>
+<tr><th>Weight less than (kg)</th><th>38</th><th>40</th><th>42</th><th>44</th><th>46</th><th>48</th><th>50</th><th>52</th></tr>
+<tr><th>Students</th><td>0</td><td>3</td><td>5</td><td>9</td><td>14</td><td>28</td><td>32</td><td>35</td></tr>
+</table>
+<details><summary>Show Answer / Solution / Graph</summary>
+<div class="answer">
+<p><b>Step 1: Plot the points:</b> (38,0), (40,3), (42,5), (44,9), (46,14), (48,28), (50,32), (52,35).</p>
+<p><b>Step 2:</b> Join the points with a smooth curve.</p>
+<div class="graph"><div id="graph2"></div></div>
+<p><b>Step 3: Verify median by formula.</b></p>
+<p>n = 35; n/2 = 17.5.</p>
+<p>Median class = 46–48; l = 46, cf = 14, f =14, h = 2.</p>
+<p>Median 46 [(17.5-14)/14] x 2.</p>
+
+<p><b>Median 46.5 kg.</b></p> </div></details> </div>
+
+<div class="card">
+
+<h3>Question 3 More Than Ogive</h3> <p>Convert the wheat production distribution into a more than cumulative frequency table and draw its ogive.</p>
+
+<table>
+
+<tr><th>Yield (quintals/hectare)</
+
+th><th>50-55</th><th>55-60</
+
+th><th>60-65</th><th>65-70</th><th>70-75</th><th>75-80</th></tr> <tr><th>Farmers</th><td>2</td><td>8</td><td>12</td><td>24</td><td>38</</table>
+
+td><td>16</td></tr>
+
+<details><summary>Show Answer /
+
+Solution Graph</summary>
+
+<div class="answer">
+
+<p><b>Step 1: More than cumulative
+
+frequency.</b></p> <table><tr><th>Yield more than or equal
+
+to</th><th>C.F.</th></tr> <tr><td>50</td><td>100</td></tr><tr><td>55</td><td>98</td></tr><tr><td>60</td><td>90</td></tr><tr><td>65</td><td>78</td></tr><tr><td>70</td><td>54</td></tr><tr><td>75</td><td>16</td></tr><tr><td>80</td><td>0</td></tr> </table>
+
+<p><b>Step 2: Plot the points:</b> (50,100), (55,98), (60,90), (65,78), (70,54), (75,16), (80,0).</p> <p><b>Step 3:</b> Join the points with a smooth decreasing curve.</p>
+
+<div class="graph"><div id="graph3"></
+
+div></div>
+
+</div></details>
+
+</div>
+
+<div class="card">
+
+<h2>Graph Practice</h2> <p>Remember these steps while drawing an ogive:</p>
+
+<ol>
+
+<li>Prepare the cumulative frequency table.</li>
+
+<li>Mark class boundaries on the
+
+X-axis.</li>
+
+<li>Mark cumulative frequencies on the
+
+Y-axis.</li> <li>Choose a suitable scale.</li> <li>Plot each ordered pair accurately.</
+
+li>
+
+<li>Join the points using a smooth
+
+curve.</li>
+
+</ol>
+
+</div>
+
+<a class="back" href="maths.html"> Back
+
+to Maths</a> </main>
+
+<script>
+
+function drawOgive(id, title, xLabel, points, xMin, xMa x, yMax) {
+
+const W=420, H=270, L=55, R=15, T=25, B=55; const pw=W-L-R,ph-H-T-B; const X=v=>L+(v-xMin)/(xMax-xMin)*pw; const Y=v=>T+ph-(v/yMax)*ph; let grid'', labels=''; for(let i=0;i<=5;i++){ let val=yMax*i/5, yy=Y(val); grid+='<line x1="${L}" y1="${yy}" x2="$ {W-R}" y2="${yy}" stroke="#ddd"/>';
+
+labels+= '<text x="${L-9}" y="${yy+4}" text-anchor="end" font-size="11">${val}</text>';
+
+}
+
+const step=(xMax-xMin)/5;
+
+for(let i=0;i<=5;i++){
+
+let val=xMin+step*i, xx=X(val);
+
+grid+'<line x1="${xx}" y1="${T}" x2="$ {xx}" y2="${H-B}" stroke="#eee"/>'; labels+= '<text x="${xx}" y="${H-B+17}" text-anchor="middle" font-size="10">$ {Number(val.toFixed(1))}</text>';
+
+}
+
+const poly-points.map(p=>'${X(p[0])},$ {Y(p[1])}').join('');
+
+const dots points.map(p=>'<circle cx="$ fill="#1746a2"/>').join(''); {X(p[0])}" cy="${Y(p[1])}" r="4"
+
+document.getElementById(id).innerHTML = <svg viewBox="0 0 ${W} ${H}" role="img"
+
+aria-label="${title}"> < text x="${W/2}" y="16"
+
+text-anchor="middle" font-size="13" font-weight="bold">${title}</text>
+
+${grid} y2="${H-B}" stroke="#222" stroke-width="2"/>
+
+<line x1="${L}" y1="${T}" x2="${L}"
+
+<line x1="${L}" y1="${H-B}" x2="${W-R}" y2="${H-B}" stroke="#222"
+
+stroke-width="2"/>
+
+${labels}
+
+<polyline points="${poly}" fill="none" stroke="#e34b4b" stroke-width="3"/> ${dots}
+
+<text x="${W/2}" y="${H-7}" text-anchor="middle" font-size="11">$ {xLabel}</text>
+
+<text x="13" y="${H/2}"
+
+text-anchor="middle" font-size="11" transform="rotate(-90 13 ${H/2})">Cumulative frequency</text> </svg>';
+
+drawogive("graph1", "Less Than Ogive Daily Income", "Daily income (*)",
+
+}
+
+[[250,0], [300,12], [350,26], [400,34], [450,40], [500,50]],250,500,50); draw0give("graph2", "Less Than Ogive Student Weights", "Weight (kg)", [[38,0], [40,3], [42,5], [44,9], [46,14], [48,28], [50,32], [52,35]],38,52,35);
+
+draw0give("graph3", "More Than Ogive Wheat Yield", "Yield (quintals/hectare)",
+
+[[50,100], [55,98], [60,90], [65,78], [70,54], [75,16], [80,0]],50,80,100); </script>
+
+</body>
+
+</html>
